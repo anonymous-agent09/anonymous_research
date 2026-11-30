@@ -1,7 +1,7 @@
 # An Agentic Retrieval-Augmented Generation Framework for Patent-Driven Knowledge Discovery
 PatentQA is an AI-powered multi-agent system that helps users discover knowledge from complex patent documents. It improves on traditional RAG approaches by iteratively refining queries, retrieving relevant information, and evaluating answer quality, producing citation-supported responses across technical domains while making patent knowledge more accessible
  <p align="center">
-  <img src="https://github.com/sofean-mso/PatentQA/blob/main/agentic_patent_rag_archi.png" width="600"/>
+  <img src="[https://github.com/sofean-mso/PatentQA/blob/main/agentic_patent_rag_archi.png](https://github.com/anonymous-agent09/anonymous_research/blob/main/agentic_patent_rag_archi.png)" width="600"/>
 </p>
 
 ## Abstract:
@@ -18,11 +18,11 @@ Patent documents constitute a valuable source of scientific and technological kn
 - 📄 Generates structured answers complete with citations
 
 <p align="center">
-  <img src="https://github.com/sofean-mso/PatentQA/blob/main/agentic_patent_rag_workflow.png" width="700"/>
+  <img src="[https://github.com/sofean-mso/PatentQA/blob/main/agentic_patent_rag_workflow.png](https://github.com/anonymous-agent09/anonymous_research/blob/main/agentic_patent_rag_workflow.png)" width="700"/>
 </p>
 
 ## License
 
-This project is licensed under the MIT See the [LICENSE](https://github.com/sofean-mso/Patent-Deep-Research/blob/main/LICENSE) file for details. 
+This project is licensed under the Apache License 2.0 See the [LICENSE]([https://github.com/sofean-mso/Patent-Deep-Research/blob/main/LICENSE](https://github.com/anonymous-agent09/anonymous_research/blob/main/LICENSE)) file for details. 
 
 
