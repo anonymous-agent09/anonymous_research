@@ -1,0 +1,68 @@
+14-Apr-26 17:35:13 - __main__ - INFO - Starting Agentic RAG API call for user 'MSO2'
+14-Apr-26 17:35:13 - __main__ - INFO - Validating request parameters are OK...
+14-Apr-26 17:35:13 - src.graph.agentic_rag_orch - INFO - Initializing AgenticRAGService with configuration:
+14-Apr-26 17:35:14 - src.graph.agentic_rag_orch - INFO - Building Agentic-RAG LangGraph workflow with RunnableConfig
+14-Apr-26 17:35:14 - src.graph.agentic_rag_orch - INFO - Compiling rag_workflow workflow
+14-Apr-26 17:35:14 - src.graph.agentic_rag_orch - INFO - \u2713 Graph rag_workflow compilation was successful
+14-Apr-26 17:35:14 - src.memory.agent_memory - INFO - Remove the old chat history for the current user
+14-Apr-26 17:35:14 - src.memory.agent_memory - INFO - 0 old chat history deleted successfully.
+14-Apr-26 17:35:14 - langfuse - WARNING - Propagated attribute 'metadata.max_search_loops' value is not a string. Dropping value.
+14-Apr-26 17:35:14 - src.agents.query_agent - INFO - 'rephrase_user_query' agent started the execution
+14-Apr-26 17:35:14 - src.memory.agent_memory - INFO - Retrieve all chat history for a user from the RAG memory
+14-Apr-26 17:35:15 - src.agents.query_agent - INFO - 'rephrase_user_query' agent finished the execution
+14-Apr-26 17:35:15 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: rephrase_user_query
+14-Apr-26 17:35:15 - src.agents.request_router_agent - INFO - route_request Agent started execution
+14-Apr-26 17:35:15 - src.memory.agent_memory - INFO - Retrieve all chat history for a user from the RAG memory
+14-Apr-26 17:35:17 - src.agents.request_router_agent - INFO - route_request Agent finished execution
+14-Apr-26 17:35:17 - src.agents.request_router_agent - INFO - continue_after_routing NODE started execution
+14-Apr-26 17:35:17 - src.agents.request_router_agent - INFO - request_routing score: 3, threshold: >=2
+14-Apr-26 17:35:17 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: route_request
+14-Apr-26 17:35:17 - src.agents.retriever_agent - INFO - 'retriever_agent' agent started the execution
+14-Apr-26 17:35:18 - src.agents.retriever_agent - INFO - 'retriever_agent' agent finished the execution
+14-Apr-26 17:35:18 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: invoke_retriever
+14-Apr-26 17:35:18 - src.tools.patent_passage_search_tool - INFO - Passage retriever tool started execution
+14-Apr-26 17:35:18 - httpr.utils - INFO - HTTPR_CA_BUNDLE environment variable not set. Skipping loading CA certificates.
+14-Apr-26 17:35:18 - httpr - INFO - response: http://p4s-p-k8swn09.fiz-karlsruhe.de/search//search/ 200 17161
+14-Apr-26 17:35:18 - src.retriever.vespa_retriever - INFO - successfully run the lexical passage retrieval
+14-Apr-26 17:35:18 - src.tools.patent_passage_search_tool - INFO - Passage retriever tool finished execution
+14-Apr-26 17:35:18 - src.agents.grader_agent - INFO - evaluate_document_relevance Agent started execution
+14-Apr-26 17:35:21 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: tools_call
+14-Apr-26 17:35:21 - src.agents.answer_agent - INFO - generate_answer Agent started execution
+14-Apr-26 17:35:27 - src.memory.agent_memory - INFO - add or update user history in RAG memory
+14-Apr-26 17:35:27 - src.memory.agent_memory - INFO - MSO2: history record was inserted/updated successfully into the database.
+14-Apr-26 17:35:27 - src.agents.answer_agent - INFO - generate_answer Agent finished execution
+14-Apr-26 17:35:27 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: generate_answer
+14-Apr-26 17:36:19 - __main__ - INFO - Starting Agentic RAG API call for user 'MSO2'
+14-Apr-26 17:36:19 - __main__ - INFO - Validating request parameters are OK...
+14-Apr-26 17:36:19 - src.graph.agentic_rag_orch - INFO - Initializing AgenticRAGService with configuration:
+14-Apr-26 17:36:19 - src.graph.agentic_rag_orch - INFO - Building Agentic-RAG LangGraph workflow with RunnableConfig
+14-Apr-26 17:36:19 - src.graph.agentic_rag_orch - INFO - Compiling rag_workflow workflow
+14-Apr-26 17:36:19 - src.graph.agentic_rag_orch - INFO - \u2713 Graph rag_workflow compilation was successful
+14-Apr-26 17:36:19 - src.memory.agent_memory - INFO - Remove the old chat history for the current user
+14-Apr-26 17:36:19 - src.memory.agent_memory - INFO - 0 old chat history deleted successfully.
+14-Apr-26 17:36:19 - langfuse - WARNING - Propagated attribute 'metadata.max_search_loops' value is not a string. Dropping value.
+14-Apr-26 17:36:19 - src.agents.query_agent - INFO - 'rephrase_user_query' agent started the execution
+14-Apr-26 17:36:19 - src.memory.agent_memory - INFO - Retrieve all chat history for a user from the RAG memory
+14-Apr-26 17:36:20 - src.agents.query_agent - INFO - 'rephrase_user_query' agent finished the execution
+14-Apr-26 17:36:20 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: rephrase_user_query
+14-Apr-26 17:36:20 - src.agents.request_router_agent - INFO - route_request Agent started execution
+14-Apr-26 17:36:20 - src.memory.agent_memory - INFO - Retrieve all chat history for a user from the RAG memory
+14-Apr-26 17:36:22 - src.agents.request_router_agent - INFO - route_request Agent finished execution
+14-Apr-26 17:36:22 - src.agents.request_router_agent - INFO - continue_after_routing NODE started execution
+14-Apr-26 17:36:22 - src.agents.request_router_agent - INFO - request_routing score: 3, threshold: >=2
+14-Apr-26 17:36:22 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: route_request
+14-Apr-26 17:36:22 - src.agents.retriever_agent - INFO - 'retriever_agent' agent started the execution
+14-Apr-26 17:36:23 - src.agents.retriever_agent - INFO - 'retriever_agent' agent finished the execution
+14-Apr-26 17:36:23 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: invoke_retriever
+14-Apr-26 17:36:23 - src.tools.patent_passage_search_tool - INFO - Passage retriever tool started execution
+14-Apr-26 17:36:23 - httpr.utils - INFO - HTTPR_CA_BUNDLE environment variable not set. Skipping loading CA certificates.
+14-Apr-26 17:36:23 - httpr - INFO - response: http://p4s-p-k8swn09.fiz-karlsruhe.de/search//search/ 200 13130
+14-Apr-26 17:36:23 - src.retriever.vespa_retriever - INFO - successfully run the hybrid passage retrieval
+14-Apr-26 17:36:23 - src.tools.patent_passage_search_tool - INFO - Passage retriever tool finished execution
+14-Apr-26 17:36:23 - src.agents.grader_agent - INFO - evaluate_document_relevance Agent started execution
+14-Apr-26 17:36:25 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: tools_call
+14-Apr-26 17:36:25 - src.agents.answer_agent - INFO - generate_answer Agent started execution
+14-Apr-26 17:36:31 - src.memory.agent_memory - INFO - add or update user history in RAG memory
+14-Apr-26 17:36:31 - src.memory.agent_memory - INFO - MSO2: history record was inserted/updated successfully into the database.
+14-Apr-26 17:36:31 - src.agents.answer_agent - INFO - generate_answer Agent finished execution
+14-Apr-26 17:36:31 - src.graph.agentic_rag_orch - INFO - Agent/Node executed: generate_answer
