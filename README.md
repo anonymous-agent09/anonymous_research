@@ -18,11 +18,11 @@ Patent documents constitute a valuable source of scientific and technological kn
 - 📄 Generates structured answers complete with citations
 
 <p align="center">
-  <img src="https://github.com/sofean-mso/PatentQA/blob/main/agentic_patent_rag_workflow.png](" width="700"/>
+  <img src="https://github.com/sofean-mso/PatentQA/blob/main/agentic_patent_rag_workflow.png" width="700"/>
 </p>
 
 ## License
 
-This project is licensed under the Apache License 2.0 See the [LICENSE]([https://github.com/sofean-mso/Patent-Deep-Research/blob/main/LICENSE](https://github.com/anonymous-agent09/anonymous_research/blob/main/LICENSE)) file for details. 
+This project is licensed under the Apache License 2.0 See the [LICENSE](https://github.com/anonymous-agent09/anonymous_research/blob/main/LICENSE)) file for details. 
 
 
